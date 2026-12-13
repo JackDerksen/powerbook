@@ -2,7 +2,7 @@
 
 ---
 
-<img width="5120" height="2824" alt="CleanShot 2026-10-23 at 4 46 20 PM@2x" src="https://github.com/user-attachments/assets/4ba9af51-2a5b-4b17-b438-23349897afd8" />
+<img width="5120" height="2822" alt="CleanShot 2026-12-12 at 7 43 09 PM@2x" src="https://github.com/user-attachments/assets/8c28fa12-1fcc-45cf-b720-98f1bb160e7d" />
 
 This is my highly-customized macOS development environment, which I'm currently using on my beloved MacBook Pro. 
 
