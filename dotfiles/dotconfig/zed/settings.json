@@ -49,6 +49,9 @@
     "colorize_brackets": false,
     "base_keymap": "VSCode",
     "icon_theme": "Catppuccin Macchiato",
+    "auto_install_extensions": {
+        "catppuccin-icons": true
+    },
     "tab_size": 4,
     "ui_font_family": "Geist Mono",
     "agent": {

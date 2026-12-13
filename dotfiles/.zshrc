@@ -22,6 +22,8 @@ setopt hist_find_no_dups
 ########################################
 if [[ -x /opt/homebrew/bin/brew ]]; then
   eval "$(/opt/homebrew/bin/brew shellenv)"
+elif [[ -x /usr/local/bin/brew ]]; then
+  eval "$(/usr/local/bin/brew shellenv)"
 elif [[ -x /home/linuxbrew/.linuxbrew/bin/brew ]]; then
   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 fi
@@ -33,14 +35,18 @@ path=(
   $HOME/bin
   $HOME/.local/bin
   $HOME/.cargo/bin
-  /opt/homebrew/opt/rustup/bin
+  ${HOMEBREW_PREFIX:-/opt/homebrew}/opt/rustup/bin
   $path
 )
 
 ########################################
-# Skim colours
+# Skim & theme colours
 ########################################
 export SKIM_DEFAULT_OPTIONS='--color=bg:#1A191C,current_bg:#2D2B30,fg:#67656F,current:#E2E2E3,matched:#FC808F,matched_bg:#1A191C,current_match:#9BE3ED,current_match_bg:#2D2B30,spinner:#9BE3ED,header:#FC808F,info:#333138,cursor:#9BE3ED,selected:#B4BEFE,prompt:#67656F,border:#222125'
+
+# Theme colours (Starship, fzf, skim), written by cloak. Its skim file replaces the
+# viis colours above once a theme has been applied.
+[[ -r ~/.config/cloak/env.sh ]] && source ~/.config/cloak/env.sh
 
 if command -v sk >/dev/null; then
   autoload -Uz compinit
@@ -99,8 +105,9 @@ path=("$BUN_INSTALL/bin" $path)
 ########################################
 # Autosuggestions
 ########################################
-AUTOSUGGEST_FILE="/opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh"
-[[ -f $AUTOSUGGEST_FILE ]] && source "$AUTOSUGGEST_FILE"
-
-bindkey '^I' autosuggest-accept
-export ZSH_AUTOSUGGEST_STRATEGY=(history completion)
+AUTOSUGGEST_FILE="${HOMEBREW_PREFIX:-/opt/homebrew}/share/zsh-autosuggestions/zsh-autosuggestions.zsh"
+if [[ -f $AUTOSUGGEST_FILE ]]; then
+  source "$AUTOSUGGEST_FILE"
+  bindkey '^I' autosuggest-accept
+  ZSH_AUTOSUGGEST_STRATEGY=(history completion)
+fi

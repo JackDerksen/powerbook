@@ -47,11 +47,11 @@ alias gitgood='git branch -m master main && git fetch --all --prune'
 ########################################
 # Fuzzy helpers
 ########################################
-# Open file in Redox via skim + tmux popup
+# Open a file in Redox via Skim
 ff() {
   local file
   file=$(fd --type f --hidden --exclude .git |
-    sk --popup center,50%,50%) || return
+    sk) || return
 
   [[ -n $file ]] && redox "$file"
 }
@@ -60,7 +60,7 @@ ff() {
 dff() {
   local directory
   directory=$(fd --type directory --hidden --exclude .git |
-    sk --popup center,50%,50%) || return
+    sk) || return
 
   [[ -n $directory ]] && builtin cd -- "$directory"
 }
