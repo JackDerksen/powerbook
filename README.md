@@ -23,7 +23,7 @@ It's built around a few fully-bespoke tools and my custom "viis" colourscheme --
 
 ### Other CLI Stuff
 - **[lx-cli](https://github.com/JackDerksen/lx-cli)** - `lx` is my own alternative to the traditional `ls` command, with nicer formatting and lots of customization options.
-- **[pomo](https://github.com/JackDerksen/pomo)** - A mostly vibe-coded, customizable CLI pomodoro timer that I use all the time.
+- **[Pomo](https://github.com/JackDerksen/pomo)** - A mostly vibe-coded, customizable CLI pomodoro timer that I use all the time.
 - **[Cloak](https://github.com/JackDerksen/cloak)** - Another vibe-coded one: switches the colour theme of all my tools at once, from a picker with a live preview or a single command. It uses my viis configs as the template for about 47 built-in themes. You could actually use it to theme basically every app listed here!
 - **[Skim](https://github.com/skim-rs/skim)** - A Rust port of FZF, a command-line **file** fuzzy finder.
 - **[FD](https://github.com/sharkdp/fd)** - A fast alternative to `find`. I use it with Skim to find files and directories.
@@ -37,7 +37,7 @@ It's built around a few fully-bespoke tools and my custom "viis" colourscheme --
 - [Raycast](https://www.raycast.com/) is a must, I won't elaborate further.
 - [Helium](https://helium.computer/) is my favourite browser, I've been using it since *looong* before its public beta. Using it alongside [Kagi](https://kagi.com/) has been a wonderfully zen experience.
 - [Transmission](https://github.com/transmission/transmission) and [IINA](https://github.com/iina/iina) have me covered for all my media acquisition and consumption needs.
-- I use [gowall](https://github.com/Achno/gowall) to tune all of my wallpapers to the "viis" theme. The base wallpapers generally come from [Unsplash](https://unsplash.com/t/3d-renders).
+- I use [Gowall](https://github.com/Achno/gowall) to tune all of my wallpapers to the "viis" theme. The base wallpapers generally come from [Unsplash](https://unsplash.com/t/3d-renders).
 
 ---
 
